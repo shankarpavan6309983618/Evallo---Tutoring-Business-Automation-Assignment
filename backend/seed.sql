@@ -1,0 +1,3 @@
+-- Example SQL to create a test organisation and admin user (run manually)
+-- Remember to set a password hash (bcrypt) before inserting real user rows.
+-- This file is a placeholder for DB admins.
